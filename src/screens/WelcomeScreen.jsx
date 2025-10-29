@@ -9,7 +9,7 @@ export default function WelcomeScreen({ navigation }) {
       resizeMode="cover"
     >
       <View style={styles.overlay}>
-        <Text style={styles.logo}>Myco<Text style={{ color: '#3BA55D' }}>Fresh</Text></Text>
+        <Text style={styles.logo}>Myco<Text style={{ color: '#118f39ff' }}>Fresh</Text></Text>
         <Text style={styles.title}>Welcome to our store</Text>
         <Text style={styles.subtitle}>
           From seeding to selling, we've got your mushrooms covered
@@ -25,10 +25,10 @@ export default function WelcomeScreen({ navigation }) {
 
 const styles = StyleSheet.create({
   bg: { flex: 1, justifyContent: 'flex-end' },
-  overlay: { padding: 30 },
+  overlay: { padding: 25 },
   logo: { fontSize: 36, fontWeight: 'bold', color: '#fff' },
-  title: { fontSize: 22, color: '#fff', marginTop: 10 },
-  subtitle: { fontSize: 14, color: '#fff', marginVertical: 10 },
+  title: { fontSize: 22, color: '#fff', marginTop: 5 },
+  subtitle: { fontSize: 10, color: '#fff', marginVertical: 10 },
   button: { backgroundColor: '#3BA55D', padding: 15, borderRadius: 10, alignItems: 'center' },
   btnText: { color: '#fff', fontWeight: 'bold' },
 });
